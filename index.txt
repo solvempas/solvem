@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solvem | Vamos a lo Seguro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --azul-solvem: #34547c;
+            --azul-oscuro: #1a2533;
+        }
+        .bg-solvem-dark { background-color: var(--azul-oscuro); }
+        .text-solvem { color: var(--azul-solvem); }
+        .border-solvem { border-color: var(--azul-solvem); }
+        
+        /* Botón WhatsApp */
+        .btn-whatsapp {
+            position: fixed; bottom: 30px; right: 30px; background-color: #25d366;
+            color: white; width: 60px; height: 60px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.4); z-index: 1000;
+            transition: transform 0.3s;
+        }
+        .btn-whatsapp:hover { transform: scale(1.1); }
+
+        /* Estilo de logos de compañías */
+        .partner-logo { max-height: 45px; filter: contrast(1.1); }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <a href="https://wa.me/543815325235" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <div class="bg-solvem-dark text-white">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center border-b border-white/10">
+            <div class="flex items-center space-x-4">
+                <img src="logo-solvem.png" alt="Solvem" class="h-12" onerror="this.src='https://via.placeholder.com/120x40/34547c/ffffff?text=SOLVEM';">
+            </div>
+            <div class="hidden lg:flex items-center space-x-8 text-xs font-bold uppercase tracking-widest">
+                <a href="#" class="hover:text-blue-300 transition">Nosotros</a>
+                <a href="#productos" class="hover:text-blue-300 transition">Productos</a>
+                <a href="#contacto" class="hover:text-blue-300 transition">Contactos</a>
+                <div class="flex items-center space-x-4 border-l border-white/20 pl-6">
+                    <i class="fas fa-envelope text-blue-400"></i>
+                    <span>info@solvem.com.ar</span>
+                </div>
+                <a href="#contacto" class="border border-white px-4 py-2 hover:bg-white hover:text-azul-oscuro transition">Contacto</a>
+            </div>
+        </nav>
+
+        <section class="relative h-[500px] flex items-center overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80" class="absolute inset-0 w-full h-full object-cover opacity-30">
+            <div class="container mx-auto px-6 relative z-10">
+                <h1 class="text-5xl md:text-6xl font-serif italic mb-2 leading-tight">Tu respaldo,<br>nuestra prioridad.</h1>
+                <p class="text-sm uppercase tracking-[0.3em] text-gray-400 mb-6">Solvem Sociedad de Productores Asesores de Seguros SAS</p>
+                <p class="text-4xl font-light italic text-blue-300">"Vamos a lo Seguro."</p>
+            </div>
+        </section>
+    </div>
+
+    <section id="productos" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Nuestros Productos</h2>
+                <div class="h-px bg-gray-200 flex-grow mx-8 hidden md:block"></div>
+                <h2 class="text-3xl font-bold text-gray-800 italic">Seguros</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-xl transition">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 right-4 bg-solvem-dark p-3 rounded-lg text-white"><i class="fas fa-envelope"></i></div>
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-bold text-xl mb-2">Seguro Automotor</h4>
+                        <p class="text-gray-400 text-sm">Protección a medida de tus necesidades y las de tu vehículo.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-xl transition">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 right-4 bg-solvem-dark p-3 rounded-lg text-white"><i class="fas fa-envelope"></i></div>
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-bold text-xl mb-2">Seguro de Hogar</h4>
+                        <p class="text-gray-400 text-sm">Tu casa es tu mundo, nosotros nos encargamos de cuidarlo.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-xl transition">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 right-4 bg-solvem-dark p-3 rounded-lg text-white"><i class="fas fa-briefcase"></i></div>
+                    </div>
+                    <div class="p-8 text-center">
+                        <h4 class="font-bold text-xl mb-2">Seguro Integral</h4>
+                        <p class="text-gray-400 text-sm">Soluciones corporativas para empresas y riesgos del trabajo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16 border-y border-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-between items-center gap-8">
+                <div class="flex items-center space-x-4 border-r pr-8 border-gray-200">
+                    <img src="ssn-logo.png" alt="SSN" class="h-14" onerror="this.src='https://www.argentina.gob.ar/sites/default/files/logo_ssn_2020.png';">
+                    <div>
+                        <p class="text-[10px] text-gray-400 font-bold uppercase">Organismo de Control</p>
+                        <p class="text-lg font-black text-gray-700">MATRICULA SSN N° 85.481</p>
+                    </div>
+                </div>
+                <img src="meridional.png" alt="Meridional" class="partner-logo" onerror="this.src='https://www.meridionalseguros.com.ar/content/dam/aig/meridional/ar/images/logo_meridional.png';">
+                <img src="sancor.png" alt="Sancor" class="partner-logo" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/e/e0/Sancor_Seguros_logo.png';">
+                <img src="andina.png" alt="Andina" class="partner-logo" onerror="this.style.display='none';">
+                <span class="text-2xl font-black italic text-gray-300">ANDINA</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 max-w-4xl bg-white p-12 rounded-3xl shadow-2xl">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold mb-2">Solicitá tu Cotización</h3>
+                <p class="text-gray-400">Tucumán, 20 de Enero de 2026</p>
+            </div>
+            <form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" placeholder="Nombre y Apellido" class="bg-gray-50 border-0 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 transition">
+                <input type="email" placeholder="Email de contacto" class="bg-gray-50 border-0 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 transition">
+                <textarea placeholder="¿Cómo podemos ayudarte?" class="md:col-span-2 bg-gray-50 border-0 p-4 rounded-xl h-32"></textarea>
+                <div class="md:col-span-2 flex justify-center mt-6">
+                    <button class="bg-solvem-dark text-white px-12 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-blue-900 transition shadow-lg">Enviar Mensaje</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-400 text-[10px] tracking-[0.2em] uppercase">
+        <div class="mb-4 space-x-6 text-sm text-gray-300">
+            <a href="https://facebook.com/solvempas" class="hover:text-blue-500"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/solvempas" class="hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+        </div>
+        © 2026 SOLVEM SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS SAS<br>
+        24 DE SEPTIEMBRE 717, PISO 4 C | SAN MIGUEL DE TUCUMÁN
+    </footer>
+
+</body>
+</html>
